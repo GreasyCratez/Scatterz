@@ -1,0 +1,47 @@
+{
+  "name": "Scatterz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Sctz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SCATTERZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Space"
+    },
+    {
+      "parameter": 5,
+      "label": "Dwell"
+    },
+    {
+      "parameter": 2,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 9,
+      "label": "Mode"
+    },
+    {
+      "parameter": 4,
+      "label": "Filter"
+    },
+    {
+      "parameter": 3,
+      "label": "Preamp"
+    }
+  ],
+  "file32": "VST/scatterz-arm32.so",
+  "file64": "VST/scatterz-arm64.so",
+  "description": "Stereo tapped-delay reverb",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

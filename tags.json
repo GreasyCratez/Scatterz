@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "scatterz",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": [
+    "ambient",
+    "stereo",
+    "lo-fi",
+    "pedal-style",
+    "circuit-bent",
+    "multi-tap"
+  ],
+  "clap": [
+    "audio-effect",
+    "reverb",
+    "stereo"
+  ],
+  "vst3": "Fx|Reverb"
+}
